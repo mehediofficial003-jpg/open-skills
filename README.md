@@ -47,6 +47,8 @@ Every skill here is one Markdown file (`SKILL.md`) plus optional examples. **You
 | [faq-builder](skills/faq-builder/SKILL.md) | Builds a grouped FAQ from support emails, chats, reviews or a product page, with optional FAQ schema |
 | [presentation-outliner](skills/presentation-outliner/SKILL.md) | Turns a topic or notes into a slide-by-slide outline with message titles, points and visuals |
 
+| [alt-text-writer](skills/alt-text-writer/SKILL.md) | Writes accessible alt text for images, screenshots and charts, and flags decorative images that should be skipped |
+
 ### Business and marketing
 
 | Skill | What it does |
